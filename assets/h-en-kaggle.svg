@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 1800 112">
+<title>KAGGLE</title>
+<defs>
+<linearGradient id="ink"><stop stop-color="#ff5ca8"/><stop offset=".53" stop-color="#ac68ff"/><stop offset="1" stop-color="#258eff"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="2.9" fill="#fff"/></pattern>
+<mask id="mesh"><rect width="1800" height="112" rx="18" fill="url(#dots)"/></mask>
+<linearGradient id="fade"><stop offset=".26" stop-color="#1c97ff" stop-opacity="0"/><stop offset="1" stop-color="#1c97ff" stop-opacity=".29"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#ff5ca8" stop-opacity=".23"/><stop offset="1" stop-color="#ff5ca8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="1798" height="110" rx="18" stroke="#2b1445" stroke-width="2" fill="#170131"/>
+<ellipse cx="1570" cy="56" rx="228" ry="216" fill="url(#aura)"/>
+<rect width="1800" height="112" fill="url(#fade)" mask="url(#mesh)"/>
+<g fill="url(#ink)"><path transform="translate(48 76) scale(0.0625 -0.0625)" d="M128 0H0V640H128V384H256V256H128ZM384 512V640H512V512ZM256 384V512H384V384ZM384 128H256V256H384ZM384 0V128H512V0Z"/>
+<path transform="translate(91 76) scale(0.0625 -0.0625)" d="M128 512V640H384V512ZM128 0H0V512H128V384H384V512H512V0H384V256H128Z"/>
+<path transform="translate(134 76) scale(0.0625 -0.0625)" d="M128 512V640H512V512ZM128 0V128H0V512H128V128H384V256H256V384H512V0Z"/>
+<path transform="translate(177 76) scale(0.0625 -0.0625)" d="M128 512V640H512V512ZM128 0V128H0V512H128V128H384V256H256V384H512V0Z"/>
+<path transform="translate(220 76) scale(0.0625 -0.0625)" d="M384 128V0H0V640H128V128Z"/>
+<path transform="translate(255 76) scale(0.0625 -0.0625)" d="M512 128V0H0V640H512V512H128V384H384V256H128V128Z"/></g><g transform="translate(1110 19)">
+ <path d="M0 0h16l16 28H16zm48 0H32L16 28h16z" fill="#ff5ca8"/>
+ <path d="M48 0H32L16 28h16z" fill="#4a91ff"/>
+ <path d="M12 24h24v6h7v6h6v24h-6v6h-7v6H12v-6H5v-6h-6V36h6v-6h7Z" fill="#e1ecff"/>
+ <path d="M16 36h16v6h6v12h-6v6H16v-6h-6V42h6Z" fill="#170131" opacity=".27"/>
+ <path d="M20 39h8v5h5v8h-5v5h-8v-5h-5v-8h5Z" fill="#e1ecff"/></g><g fill="#e1ecff"><path transform="translate(1180 71) scale(0.046875 -0.046875)" d="M128 512V640H512V512ZM0 384V512H128V384ZM128 384H384V256H128ZM512 128H384V256H512ZM384 128V0H0V128Z"/>
+<path transform="translate(1212 71) scale(0.046875 -0.046875)" d="M128 0H0V640H128Z"/>
+<path transform="translate(1226 71) scale(0.046875 -0.046875)" d="M384 128V0H0V640H128V128Z"/>
+<path transform="translate(1252 71) scale(0.046875 -0.046875)" d="M128 256H0V640H128ZM256 256V640H384V256ZM256 0H128V256H256Z"/>
+<path transform="translate(1278 71) scale(0.046875 -0.046875)" d="M512 128V0H0V640H512V512H128V384H384V256H128V128Z"/>
+<path transform="translate(1310 71) scale(0.046875 -0.046875)" d="M128 0H0V640H384V512H128V384H384V256H128ZM512 384H384V512H512ZM512 0H384V256H512Z"/></g><g transform="translate(1460 19)">
+ <path d="M0 0h16l16 28H16zm48 0H32L16 28h16z" fill="#ff5ca8"/>
+ <path d="M48 0H32L16 28h16z" fill="#4a91ff"/>
+ <path d="M12 24h24v6h7v6h6v24h-6v6h-7v6H12v-6H5v-6h-6V36h6v-6h7Z" fill="#ffaf7d"/>
+ <path d="M16 36h16v6h6v12h-6v6H16v-6h-6V42h6Z" fill="#170131" opacity=".27"/>
+ <path d="M20 39h8v5h5v8h-5v5h-8v-5h-5v-8h5Z" fill="#ffaf7d"/></g><g fill="#ffaf7d"><path transform="translate(1530 71) scale(0.046875 -0.046875)" d="M128 128H384V0H0V640H384V512H128V384H384V256H128ZM512 384H384V512H512ZM512 128H384V256H512Z"/>
+<path transform="translate(1562 71) scale(0.046875 -0.046875)" d="M128 0H0V640H384V512H128V384H384V256H128ZM512 384H384V512H512ZM512 0H384V256H512Z"/>
+<path transform="translate(1594 71) scale(0.046875 -0.046875)" d="M128 512V640H384V512ZM128 128H0V512H128ZM512 128H384V512H512ZM384 128V0H128V128Z"/>
+<path transform="translate(1626 71) scale(0.046875 -0.046875)" d="M128 0H0V640H128V512H256V384H128ZM512 0H384V256H256V384H384V640H512Z"/>
+<path transform="translate(1658 71) scale(0.046875 -0.046875)" d="M384 384H256V512H0V640H384ZM256 384V256H128V384ZM384 128V0H0V256H128V128Z"/>
+<path transform="translate(1684 71) scale(0.046875 -0.046875)" d="M512 128V0H0V640H512V512H128V384H384V256H128V128Z"/></g></svg>

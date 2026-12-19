@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 1800 112">
+<title>EXPERIENCE</title>
+<defs>
+<linearGradient id="ink"><stop stop-color="#ff5ca8"/><stop offset=".53" stop-color="#ac68ff"/><stop offset="1" stop-color="#258eff"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="2.9" fill="#fff"/></pattern>
+<mask id="mesh"><rect width="1800" height="112" rx="18" fill="url(#dots)"/></mask>
+<linearGradient id="fade"><stop offset=".26" stop-color="#1c97ff" stop-opacity="0"/><stop offset="1" stop-color="#1c97ff" stop-opacity=".29"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#ff5ca8" stop-opacity=".23"/><stop offset="1" stop-color="#ff5ca8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="1798" height="110" rx="18" stroke="#2b1445" stroke-width="2" fill="#170131"/>
+<ellipse cx="1570" cy="56" rx="228" ry="216" fill="url(#aura)"/>
+<rect width="1800" height="112" fill="url(#fade)" mask="url(#mesh)"/>
+<g fill="url(#ink)"><path transform="translate(48 76) scale(0.0625 -0.0625)" d="M512 128V0H0V640H512V512H128V384H384V256H128V128Z"/>
+<path transform="translate(91 76) scale(0.0625 -0.0625)" d="M128 384H0V640H128ZM384 384H256V640H384ZM256 384V256H128V384ZM128 0H0V256H128ZM384 0H256V256H384Z"/>
+<path transform="translate(126 76) scale(0.0625 -0.0625)" d="M128 0H0V640H384V512H128V384H384V256H128ZM384 384V512H512V384Z"/>
+<path transform="translate(169 76) scale(0.0625 -0.0625)" d="M512 128V0H0V640H512V512H128V384H384V256H128V128Z"/>
+<path transform="translate(212 76) scale(0.0625 -0.0625)" d="M128 0H0V640H384V512H128V384H384V256H128ZM512 384H384V512H512ZM512 0H384V256H512Z"/>
+<path transform="translate(255 76) scale(0.0625 -0.0625)" d="M128 0H0V640H128Z"/>
+<path transform="translate(274 76) scale(0.0625 -0.0625)" d="M512 128V0H0V640H512V512H128V384H384V256H128V128Z"/>
+<path transform="translate(317 76) scale(0.0625 -0.0625)" d="M128 0H0V640H128V512H256V384H128ZM512 0H384V256H256V384H384V640H512Z"/>
+<path transform="translate(360 76) scale(0.0625 -0.0625)" d="M128 512V640H384V512ZM128 128H0V512H128ZM384 384V512H512V384ZM512 128H384V256H512ZM384 128V0H128V128Z"/>
+<path transform="translate(403 76) scale(0.0625 -0.0625)" d="M512 128V0H0V640H512V512H128V384H384V256H128V128Z"/></g></svg>
