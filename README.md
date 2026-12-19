@@ -28,6 +28,25 @@ I work in grocery retail analytics. I’m especially interested in measuring how
 | **RSNA Knee Abnormality Detection** · ROC AUC 0.944 · [Write-up](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) | [🥈 212th of 6,299](https://www.kaggle.com/certification/competitions/seme4k0/rsna-knee-abnormality-detection) |
 | **Enveda CASMI 2026** · mass spectra | [🥉 449th of 7,275](https://www.kaggle.com/certification/competitions/seme4k0/enveda-CASMI26-molecule-id-mass-spectra) |
 
+<img src="assets/h-en-research.svg" width="900" alt="Research" />
+
+**PIERE 2026** · [Latency, energy, and fidelity of text embedding inference on the Apple Neural Engine](https://github.com/SeMe4K-0/ane-embedding-benchmark)
+> We compared latency, energy use and numerical fidelity for six text embedding models on an Apple M4 Pro. The Neural Engine used the least net energy across all 36 combinations of model, sequence length and batch size.
+
+**IIASU 2026** · [Evaluation and Preparation of Generated Background Music for Computer Games](https://github.com/SeMe4K-0/loopable-game-music)
+> We tested 8,736 clips from five music generation models to see how well they loop and whether trimming them on beat boundaries improves the transition.
+
+<img src="assets/h-en-events.svg" width="900" alt="Competitions and intensive courses" />
+
+| Year | Event | Result | Link |
+|---|---|---|---|
+| 2026 | **E-CUP 2026 (Ozon)**: 30-day user GMV forecast · team O3 | ![14th of 316](https://img.shields.io/badge/14th%20of%20316-FF5CA8?style=flat-square) RMSLE 1.6631 | [solution](https://github.com/SeMe4K-0/Ozon-ecup-2026-user-ltv) |
+| 2026 | **Yandex ML Challenge** (Young & Yandex), final | ![42nd of 100 finalists](https://img.shields.io/badge/42nd%20of%20100%20finalists-FF5CA8?style=flat-square) | [certificate](certificates/2026-yandex-ml-challenge-42.pdf) |
+| 2026 | **Nornickel AI Science Hack**: ore classification from microscopy | ![finalist](https://img.shields.io/badge/finalist-FF5CA8?style=flat-square) macro-F1 0.91 | [solution](https://github.com/SeMe4K-0/OreScope) |
+| 2026 | **DatsSol hackathon** (DatsTeam): colony-control bot | ![16th of 166](https://img.shields.io/badge/16th%20of%20166-FF5CA8?style=flat-square) | [solution](https://github.com/SeMe4K-0/Hackathon_DatsTeam) |
+| 2026 | **Yandex School of Data Analysis** · AI Analytics Week | ![100 / 100](https://img.shields.io/badge/100%20%2F%20100-FF5CA8?style=flat-square) | [certificate](certificates/2026-shad-ai-analytics-week-en.pdf) |
+| 2026 | **Yandex School of Data Analysis** · AI Agents Security Week | ![99.81 / 100](https://img.shields.io/badge/99.81%20%2F%20100-FF5CA8?style=flat-square) guardrail, from 61.54 · red team 71.43 / 100 | [certificate](certificates/2026-shad-ai-agents-security-week.pdf) |
+
 <img src="assets/h-en-projects.png" width="900" alt="Projects" />
 
 **[X5 RetailHero Uplift](https://github.com/SeMe4K-0/X5-retailhero-uplift)** · personal project using public data &nbsp;![Δ uplift@10% +9.53 pp](https://img.shields.io/badge/%CE%94%20uplift%4010%25-%2B9.53%20pp-FF5CA8?style=flat-square&labelColor=170131)
@@ -63,25 +82,6 @@ I work in grocery retail analytics. I’m especially interested in measuring how
 </details>
 
 [![View all projects](https://img.shields.io/badge/View%20all%20projects-FF5CA8?style=for-the-badge&logo=github&logoColor=170131)](https://github.com/SeMe4K-0?tab=repositories)
-
-<img src="assets/h-en-research.svg" width="900" alt="Research" />
-
-**PIERE 2026** · [Latency, energy, and fidelity of text embedding inference on the Apple Neural Engine](https://github.com/SeMe4K-0/ane-embedding-benchmark)
-> We compared latency, energy use and numerical fidelity for six text embedding models on an Apple M4 Pro. The Neural Engine used the least net energy across all 36 combinations of model, sequence length and batch size.
-
-**IIASU 2026** · [Evaluation and Preparation of Generated Background Music for Computer Games](https://github.com/SeMe4K-0/loopable-game-music)
-> We tested 8,736 clips from five music generation models to see how well they loop and whether trimming them on beat boundaries improves the transition.
-
-<img src="assets/h-en-events.svg" width="900" alt="Competitions and intensive courses" />
-
-| Year | Event | Result | Link |
-|---|---|---|---|
-| 2026 | **E-CUP 2026 (Ozon)**: 30-day user GMV forecast · team O3 | ![14th of 316](https://img.shields.io/badge/14th%20of%20316-FF5CA8?style=flat-square) RMSLE 1.6631 | [solution](https://github.com/SeMe4K-0/Ozon-ecup-2026-user-ltv) |
-| 2026 | **Yandex ML Challenge** (Young & Yandex), final | ![42nd of 100 finalists](https://img.shields.io/badge/42nd%20of%20100%20finalists-FF5CA8?style=flat-square) | [certificate](certificates/2026-yandex-ml-challenge-42.pdf) |
-| 2026 | **Nornickel AI Science Hack**: ore classification from microscopy | ![finalist](https://img.shields.io/badge/finalist-FF5CA8?style=flat-square) macro-F1 0.91 | [solution](https://github.com/SeMe4K-0/OreScope) |
-| 2026 | **DatsSol hackathon** (DatsTeam): colony-control bot | ![16th of 166](https://img.shields.io/badge/16th%20of%20166-FF5CA8?style=flat-square) | [solution](https://github.com/SeMe4K-0/Hackathon_DatsTeam) |
-| 2026 | **Yandex School of Data Analysis** · AI Analytics Week | ![100 / 100](https://img.shields.io/badge/100%20%2F%20100-FF5CA8?style=flat-square) | [certificate](certificates/2026-shad-ai-analytics-week-en.pdf) |
-| 2026 | **Yandex School of Data Analysis** · AI Agents Security Week | ![99.81 / 100](https://img.shields.io/badge/99.81%20%2F%20100-FF5CA8?style=flat-square) guardrail, from 61.54 · red team 71.43 / 100 | [certificate](certificates/2026-shad-ai-agents-security-week.pdf) |
 
 <img src="assets/h-en-education.png" width="900" alt="Education" />
 
