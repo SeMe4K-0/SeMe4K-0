@@ -15,9 +15,9 @@
 
 <img src="assets/h-en-about.png" width="900" alt="About" />
 
-Fourth-year student at Bauman Moscow State Technical University (Dept. IU5), graduating in 2027.
-I build models on tabular data and time series, work on uplift modelling and experiment statistics,
-and also do computer vision and audio. I take models through to a service with an API, tests and Docker. Open to Data Science and ML internships.
+I’ve been a **Data Analyst at X5** since November 20, 2026. I’m a fourth-year student at Bauman Moscow State Technical University (IU5).
+
+In my own projects, I work on forecasting, measuring the impact of marketing campaigns, computer vision and audio.
 
 <img src="assets/h-en-skills.png" width="900" alt="Skills" />
 
@@ -27,6 +27,16 @@ and also do computer vision and audio. I take models through to a service with a
 | **DL · CV · Audio** | ![PyTorch](https://img.shields.io/badge/PyTorch-2B1052?style=flat-square&logo=pytorch&logoColor=FF5CA8) ![torchvision](https://img.shields.io/badge/torchvision-2B1052?style=flat-square) ![segmentation-models-pytorch](https://img.shields.io/badge/segmentation--models--pytorch-2B1052?style=flat-square) ![albumentations](https://img.shields.io/badge/albumentations-2B1052?style=flat-square) ![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-2B1052?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-2B1052?style=flat-square&logo=opencv&logoColor=FF5CA8) ![CoreML](https://img.shields.io/badge/CoreML-2B1052?style=flat-square&logo=apple&logoColor=FF5CA8) ![torchaudio · librosa](https://img.shields.io/badge/torchaudio%20%C2%B7%20librosa-2B1052?style=flat-square) ![Demucs · museval](https://img.shields.io/badge/Demucs%20%C2%B7%20museval-2B1052?style=flat-square) |
 | **LLM · NLP** | ![Transformers](https://img.shields.io/badge/Transformers-2B1052?style=flat-square&logo=huggingface&logoColor=FF5CA8) ![Gemini API](https://img.shields.io/badge/Gemini%20API-2B1052?style=flat-square&logo=googlegemini&logoColor=FF5CA8) ![CLAP · MERT · EnCodec](https://img.shields.io/badge/CLAP%20%C2%B7%20MERT%20%C2%B7%20EnCodec-2B1052?style=flat-square) ![TF-IDF · embeddings](https://img.shields.io/badge/TF--IDF%20%C2%B7%20embeddings-2B1052?style=flat-square) ![prompt engineering · evals](https://img.shields.io/badge/prompt%20engineering%20%C2%B7%20evals-2B1052?style=flat-square) ![guardrails · red team](https://img.shields.io/badge/guardrails%20%C2%B7%20red%20team-2B1052?style=flat-square) |
 | **Data · Infra** | ![SQL · PostgreSQL](https://img.shields.io/badge/SQL%20%C2%B7%20PostgreSQL-2B1052?style=flat-square&logo=postgresql&logoColor=FF5CA8) ![dbt](https://img.shields.io/badge/dbt-2B1052?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-2B1052?style=flat-square&logo=fastapi&logoColor=FF5CA8) ![Docker · Compose](https://img.shields.io/badge/Docker%20%C2%B7%20Compose-2B1052?style=flat-square&logo=docker&logoColor=FF5CA8) ![pytest](https://img.shields.io/badge/pytest-2B1052?style=flat-square&logo=pytest&logoColor=FF5CA8) ![Git · Git LFS](https://img.shields.io/badge/Git%20%C2%B7%20Git%20LFS-2B1052?style=flat-square&logo=git&logoColor=FF5CA8) ![Linux](https://img.shields.io/badge/Linux-2B1052?style=flat-square&logo=linux&logoColor=FF5CA8) ![Go](https://img.shields.io/badge/Go-2B1052?style=flat-square&logo=go&logoColor=FF5CA8) ![gRPC](https://img.shields.io/badge/gRPC-2B1052?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-2B1052?style=flat-square&logo=redis&logoColor=FF5CA8) |
+
+### Research
+
+Semyon Davshits and Svetlana Loseva · Bauman Moscow State Technical University · Both papers are currently unpublished.
+
+**PIERE 2026** · [Latency, energy, and fidelity of text embedding inference on the Apple Neural Engine](https://github.com/SeMe4K-0/ane-embedding-benchmark)
+> We compared latency, energy use and numerical fidelity for six text embedding models on an Apple M4 Pro. The Neural Engine used the least net energy across all 36 combinations of model, sequence length and batch size.
+
+**IIASU 2026** · [Evaluation and Preparation of Generated Background Music for Computer Games](https://github.com/SeMe4K-0/loopable-game-music)
+> We tested 8,736 clips from five music generation models to see how well they loop and whether trimming them on beat boundaries improves the transition.
 
 <img src="assets/h-en-projects.png" width="900" alt="Projects" />
 
@@ -45,6 +55,12 @@ and also do computer vision and audio. I take models through to a service with a
 **[FAD Benchmark](https://github.com/SeMe4K-0/Music-generation-fad-benchmark)** · evaluating generative music models · research at Bauman MSTU &nbsp;![benchmark 5 models · 3 embedders](https://img.shields.io/badge/benchmark-5%20models%20%C2%B7%203%20embedders-FF5CA8?style=flat-square&labelColor=170131)
 > Five open-source text-to-music models (MusicGen, AudioLDM-M/L, MusicLDM, Riffusion) compared with FAD, **FAD-inf**, per-song FAD and CLAP Score, using three embedders (CLAP-LAION-Music, MERT-v1-95M, EnCodec) and two reference sets. The leader depends on the reference: **AudioLDM-M** on FMA-Pop (CLAP-FAD 0.039), **MusicLDM** on MTG-Jamendo (0.0044).
 
+**[О!дин запрос](https://github.com/SeMe4K-0/ostrovok-hackathon-2026-ekvivalentno)** · Ostrovok! Hackathon 2026
+> A GigaChat travel agent finds hotels and transport through Tutu MCP, maps the itinerary and revises it as plans change.
+
+**[API gateway simulation](https://github.com/SeMe4K-0/api-gateway-simulation)** · Python
+> An interactive simulation shows how gateway settings affect queue lengths, channel utilisation and rejected requests.
+
 **[AI Team Assistant](https://github.com/SeMe4K-0/Ai-team-assistant)** · LLM assistant with a strict answer format &nbsp;[![demo live](https://img.shields.io/badge/demo-live-FF5CA8?style=flat-square&labelColor=170131)](https://ai-assistant-beige-xi.vercel.app)
 > Google Gemini behind a server-side route with structured output through `responseSchema`, so the JSON is valid by construction. Prompt-evals run 4 synthetic requests, including a prompt injection, and check the structure and content invariants.
 
@@ -55,9 +71,20 @@ and also do computer vision and audio. I take models through to a service with a
 
 <img src="assets/h-en-competitions.png" width="900" alt="Competitions" />
 
+<details>
+<summary><strong>Kaggle · 🥈 Silver and 🥉 Bronze</strong></summary>
+
+[My Kaggle profile](https://www.kaggle.com/seme4k0)
+
+| Competition | Rank | Links |
+|---|---|---|
+| Enveda CASMI 2026 - Molecule ID From Mass Spectra | 🥉 449th of 7,275 | [Certificate](https://www.kaggle.com/certification/competitions/seme4k0/enveda-CASMI26-molecule-id-mass-spectra) |
+| RSNA Knee Abnormality Detection · ROC AUC 0.944 | 🥈 212th of 6,299 | [Certificate](https://www.kaggle.com/certification/competitions/seme4k0/rsna-knee-abnormality-detection) · [Write-up](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) |
+
+</details>
+
 | Year | Competition | Result | Link |
 |---|---|---|---|
-| 2026 | **RSNA Knee Abnormality Detection** (Kaggle) | ![212th of 6,300](https://img.shields.io/badge/212th%20of%206%2C300-FF5CA8?style=flat-square) ROC AUC 0.944 | [write-up](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) |
 | 2026 | **E-CUP 2026 (Ozon)**: 30-day user GMV forecast · team O3 | ![14th of 316](https://img.shields.io/badge/14th%20of%20316-FF5CA8?style=flat-square) RMSLE 1.6631 | [solution](https://github.com/SeMe4K-0/Ozon-ecup-2026-user-ltv) |
 | 2026 | **Yandex ML Challenge** (Young & Yandex), final | ![42nd of 100 finalists](https://img.shields.io/badge/42nd%20of%20100%20finalists-FF5CA8?style=flat-square) | [certificate](certificates/2026-yandex-ml-challenge-42.pdf) |
 | 2026 | **Yandex School of Data Analysis**: AI Agents Security Week | ![99.81 / 100](https://img.shields.io/badge/99.81%20%2F%20100-FF5CA8?style=flat-square) guardrail, from 61.54 · red team 71.43 / 100 | [certificate](certificates/2026-shad-ai-agents-security-week.pdf) |
@@ -69,6 +96,7 @@ and also do computer vision and audio. I take models through to a service with a
 | Institution | Programme | Year |
 |---|---|---|
 | **Bauman Moscow State Technical University** | BSc, Informatics and Computer Engineering (09.03.01), Dept. IU5 | 4th year, graduating 2027 |
+| **Yandex School of Data Analysis** | [AI Analytics Week](certificates/2026-shad-ai-analytics-week-en.pdf) | November 23-27, 2026 |
 
 <div align="center">
 

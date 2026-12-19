@@ -15,9 +15,9 @@
 
 <img src="assets/h-ru-about.png" width="900" alt="Обо мне" />
 
-Студент 4 курса МГТУ им. Н. Э. Баумана, кафедра ИУ5, выпуск 2027.
-Строю модели на табличных данных и временных рядах, занимаюсь uplift-моделированием и статистикой
-экспериментов, а также computer vision и аудио. Довожу модели до сервиса с API, тестами и Docker. Открыт к стажировкам в Data Science и ML.
+С 20 ноября 2026 года работаю **аналитиком данных в X5**. Учусь на 4 курсе МГТУ им. Н. Э. Баумана, кафедра ИУ5.
+
+В своих проектах занимаюсь прогнозированием, оцениваю эффект рассылок и работаю с изображениями и аудио.
 
 <img src="assets/h-ru-skills.png" width="900" alt="Навыки" />
 
@@ -27,6 +27,16 @@
 | **DL · CV · аудио** | ![PyTorch](https://img.shields.io/badge/PyTorch-2B1052?style=flat-square&logo=pytorch&logoColor=FF5CA8) ![torchvision](https://img.shields.io/badge/torchvision-2B1052?style=flat-square) ![segmentation-models-pytorch](https://img.shields.io/badge/segmentation--models--pytorch-2B1052?style=flat-square) ![albumentations](https://img.shields.io/badge/albumentations-2B1052?style=flat-square) ![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-2B1052?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-2B1052?style=flat-square&logo=opencv&logoColor=FF5CA8) ![CoreML](https://img.shields.io/badge/CoreML-2B1052?style=flat-square&logo=apple&logoColor=FF5CA8) ![torchaudio · librosa](https://img.shields.io/badge/torchaudio%20%C2%B7%20librosa-2B1052?style=flat-square) ![Demucs · museval](https://img.shields.io/badge/Demucs%20%C2%B7%20museval-2B1052?style=flat-square) |
 | **LLM · NLP** | ![Transformers](https://img.shields.io/badge/Transformers-2B1052?style=flat-square&logo=huggingface&logoColor=FF5CA8) ![Gemini API](https://img.shields.io/badge/Gemini%20API-2B1052?style=flat-square&logo=googlegemini&logoColor=FF5CA8) ![CLAP · MERT · EnCodec](https://img.shields.io/badge/CLAP%20%C2%B7%20MERT%20%C2%B7%20EnCodec-2B1052?style=flat-square) ![TF-IDF · embeddings](https://img.shields.io/badge/TF--IDF%20%C2%B7%20embeddings-2B1052?style=flat-square) ![prompt engineering · evals](https://img.shields.io/badge/prompt%20engineering%20%C2%B7%20evals-2B1052?style=flat-square) ![guardrails · red team](https://img.shields.io/badge/guardrails%20%C2%B7%20red%20team-2B1052?style=flat-square) |
 | **Данные · инфраструктура** | ![SQL · PostgreSQL](https://img.shields.io/badge/SQL%20%C2%B7%20PostgreSQL-2B1052?style=flat-square&logo=postgresql&logoColor=FF5CA8) ![dbt](https://img.shields.io/badge/dbt-2B1052?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-2B1052?style=flat-square&logo=fastapi&logoColor=FF5CA8) ![Docker · Compose](https://img.shields.io/badge/Docker%20%C2%B7%20Compose-2B1052?style=flat-square&logo=docker&logoColor=FF5CA8) ![pytest](https://img.shields.io/badge/pytest-2B1052?style=flat-square&logo=pytest&logoColor=FF5CA8) ![Git · Git LFS](https://img.shields.io/badge/Git%20%C2%B7%20Git%20LFS-2B1052?style=flat-square&logo=git&logoColor=FF5CA8) ![Linux](https://img.shields.io/badge/Linux-2B1052?style=flat-square&logo=linux&logoColor=FF5CA8) ![Go](https://img.shields.io/badge/Go-2B1052?style=flat-square&logo=go&logoColor=FF5CA8) ![gRPC](https://img.shields.io/badge/gRPC-2B1052?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-2B1052?style=flat-square&logo=redis&logoColor=FF5CA8) |
+
+### Научные работы
+
+Семён Давшиц и Светлана Лосева · МГТУ им. Н. Э. Баумана · обе статьи пока не опубликованы.
+
+**PIERE 2026** · [Latency, energy, and fidelity of text embedding inference on the Apple Neural Engine](https://github.com/SeMe4K-0/ane-embedding-benchmark)
+> Сравнили скорость, энергопотребление и точность вычислений шести моделей текстовых эмбеддингов на Apple M4 Pro. Во всех 36 сочетаниях модели, длины текста и размера батча меньше всего энергии расходовал Neural Engine.
+
+**ИИАСУ 2026** · [Оценка и подготовка сгенерированной фоновой музыки для компьютерных игр](https://github.com/SeMe4K-0/loopable-game-music)
+> На 8 736 фрагментах от пяти моделей проверили, насколько хорошо музыка зацикливается и помогает ли обрезка по долям сделать переход менее заметным.
 
 <img src="assets/h-ru-projects.png" width="900" alt="Проекты" />
 
@@ -45,6 +55,12 @@
 **[FAD Benchmark](https://github.com/SeMe4K-0/Music-generation-fad-benchmark)** · оценка генеративных моделей музыки · НИР МГТУ &nbsp;![бенчмарк 5 моделей · 3 эмбеддера](https://img.shields.io/badge/%D0%B1%D0%B5%D0%BD%D1%87%D0%BC%D0%B0%D1%80%D0%BA-5%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B5%D0%B9%20%C2%B7%203%20%D1%8D%D0%BC%D0%B1%D0%B5%D0%B4%D0%B4%D0%B5%D1%80%D0%B0-FF5CA8?style=flat-square&labelColor=170131)
 > Пять open-source моделей генерации музыки по тексту (MusicGen, AudioLDM-M/L, MusicLDM, Riffusion) сравниваются по FAD, **FAD-inf**, per-song FAD и CLAP Score, с тремя эмбеддерами (CLAP-LAION-Music, MERT-v1-95M, EnCodec) и двумя референсами. Лидер зависит от референса: **AudioLDM-M** на FMA-Pop (CLAP-FAD 0.039), **MusicLDM** на MTG-Jamendo (0.0044).
 
+**[О!дин запрос](https://github.com/SeMe4K-0/ostrovok-hackathon-2026-ekvivalentno)** · Ostrovok! Hackathon 2026
+> Агент на GigaChat подбирает отели и транспорт через Туту MCP, показывает маршрут на карте и меняет план поездки по ходу диалога.
+
+**[Модель API-шлюза](https://github.com/SeMe4K-0/api-gateway-simulation)** · Python
+> Интерактивная симуляция показывает, как меняются очереди, загрузка каналов и число отказов при разных настройках шлюза.
+
 **[AI Team Assistant](https://github.com/SeMe4K-0/Ai-team-assistant)** · LLM-ассистент со строгим форматом ответа &nbsp;[![демо онлайн](https://img.shields.io/badge/%D0%B4%D0%B5%D0%BC%D0%BE-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-FF5CA8?style=flat-square&labelColor=170131)](https://ai-assistant-beige-xi.vercel.app)
 > Google Gemini через серверный роут, structured output через `responseSchema`, поэтому JSON валиден по построению. Prompt-evals прогоняют 4 синтетических запроса, включая prompt-injection, и проверяют структуру и содержательные инварианты.
 
@@ -55,9 +71,20 @@
 
 <img src="assets/h-ru-competitions.png" width="900" alt="Соревнования" />
 
+<details>
+<summary><strong>Kaggle · 🥈 Серебро и 🥉 бронза</strong></summary>
+
+[Мой профиль на Kaggle](https://www.kaggle.com/seme4k0)
+
+| Соревнование | Место | Ссылки |
+|---|---|---|
+| Enveda CASMI 2026 - Molecule ID From Mass Spectra | 🥉 449 из 7 275 | [Сертификат](https://www.kaggle.com/certification/competitions/seme4k0/enveda-CASMI26-molecule-id-mass-spectra) |
+| RSNA Knee Abnormality Detection · ROC AUC 0.944 | 🥈 212 из 6 299 | [Сертификат](https://www.kaggle.com/certification/competitions/seme4k0/rsna-knee-abnormality-detection) · [Разбор решения](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) |
+
+</details>
+
 | Год | Соревнование | Результат | Ссылка |
 |---|---|---|---|
-| 2026 | **RSNA Knee Abnormality Detection** (Kaggle) | ![212 место из 6 300](https://img.shields.io/badge/212%20%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%D0%B8%D0%B7%206%20300-FF5CA8?style=flat-square) ROC AUC 0.944 | [write-up](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) |
 | 2026 | **E-CUP 2026 (Ozon)**: прогноз GMV пользователей на 30 дней · команда O3 | ![14 место из 316](https://img.shields.io/badge/14%20%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%D0%B8%D0%B7%20316-FF5CA8?style=flat-square) RMSLE 1.6631 | [решение](https://github.com/SeMe4K-0/Ozon-ecup-2026-user-ltv) |
 | 2026 | **Yandex ML Challenge** (Young & Yandex), финал | ![42 место из 100 финалистов](https://img.shields.io/badge/42%20%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%D0%B8%D0%B7%20100%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2-FF5CA8?style=flat-square) | [сертификат](certificates/2026-yandex-ml-challenge-42.pdf) |
 | 2026 | **ШАД Яндекса**: интенсив AI Agents Security Week | ![99.81 / 100](https://img.shields.io/badge/99.81%20%2F%20100-FF5CA8?style=flat-square) guardrail, старт 61.54 · red team 71.43 / 100 | [сертификат](certificates/2026-shad-ai-agents-security-week.pdf) |
@@ -69,6 +96,7 @@
 | Учебное заведение | Программа | Год |
 |---|---|---|
 | **МГТУ им. Н. Э. Баумана** | Бакалавриат, 09.03.01 «Информатика и вычислительная техника», кафедра ИУ5 | 4 курс, выпуск 2027 |
+| **Школа анализа данных Яндекса** | [AI Analytics Week](certificates/2026-shad-ai-analytics-week-ru.pdf) | 23-27 ноября 2026 |
 
 <div align="center">
 
