@@ -1,16 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 1800 112">
 <title>ОПЫТ РАБОТЫ</title>
 <defs>
-<linearGradient id="ink"><stop stop-color="#ff5ca8"/><stop offset=".53" stop-color="#ac68ff"/><stop offset="1" stop-color="#258eff"/></linearGradient>
+<linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="48" x2="512"><stop stop-color="#ff5ca8"/><stop offset=".45" stop-color="#a66bff"/><stop offset="1" stop-color="#1c97ff"/></linearGradient>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="2.9" fill="#fff"/></pattern>
 <mask id="mesh"><rect width="1800" height="112" rx="18" fill="url(#dots)"/></mask>
-<linearGradient id="fade"><stop offset=".26" stop-color="#1c97ff" stop-opacity="0"/><stop offset="1" stop-color="#1c97ff" stop-opacity=".29"/></linearGradient>
-<radialGradient id="aura"><stop stop-color="#ff5ca8" stop-opacity=".23"/><stop offset="1" stop-color="#ff5ca8" stop-opacity="0"/></radialGradient>
-</defs>
-<rect x="1" y="1" width="1798" height="110" rx="18" stroke="#2b1445" stroke-width="2" fill="#170131"/>
-<ellipse cx="1570" cy="56" rx="228" ry="216" fill="url(#aura)"/>
-<rect width="1800" height="112" fill="url(#fade)" mask="url(#mesh)"/>
-<g fill="url(#ink)"><path transform="translate(48 76) scale(0.0625 -0.0625)" d="M128 512V640H384V512ZM128 128H0V512H128ZM512 128H384V512H512ZM384 128V0H128V128Z"/>
+<linearGradient id="fade"><stop offset=".245" stop-color="#1c97ff" stop-opacity="0"/><stop offset="1" stop-color="#1c97ff" stop-opacity=".32"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#ff5ca8" stop-opacity=".225"/><stop offset="1" stop-color="#ff5ca8" stop-opacity="0"/></radialGradient>
+<clipPath id="label" clipPathUnits="userSpaceOnUse">
+<path transform="translate(48 76) scale(0.0625 -0.0625)" d="M128 512V640H384V512ZM128 128H0V512H128ZM512 128H384V512H512ZM384 128V0H128V128Z"/>
 <path transform="translate(91 76) scale(0.0625 -0.0625)" d="M128 0H0V640H512V0H384V512H128Z"/>
 <path transform="translate(134 76) scale(0.0625 -0.0625)" d="M0 0V640H128V384H384V256H128V128H384V0ZM768 0H640V640H768ZM512 128H384V256H512Z"/>
 <path transform="translate(193 76) scale(0.0625 -0.0625)" d="M256 0H128V512H0V640H384V512H256Z"/>
@@ -19,4 +16,10 @@
 <path transform="translate(333 76) scale(0.0625 -0.0625)" d="M128 128H384V0H0V640H512V512H128V384H384V256H128ZM512 128H384V256H512Z"/>
 <path transform="translate(376 76) scale(0.0625 -0.0625)" d="M128 512V640H384V512ZM128 128H0V512H128ZM512 128H384V512H512ZM384 128V0H128V128Z"/>
 <path transform="translate(419 76) scale(0.0625 -0.0625)" d="M256 0H128V512H0V640H384V512H256Z"/>
-<path transform="translate(454 76) scale(0.0625 -0.0625)" d="M0 0V640H128V384H384V256H128V128H384V0ZM768 0H640V640H768ZM512 128H384V256H512Z"/></g></svg>
+<path transform="translate(454 76) scale(0.0625 -0.0625)" d="M0 0V640H128V384H384V256H128V128H384V0ZM768 0H640V640H768ZM512 128H384V256H512Z"/>
+</clipPath>
+</defs>
+<rect x="1" y="1" width="1798" height="110" rx="18" stroke="#2b1445" stroke-width="2" fill="#170131"/>
+<ellipse cx="1570" cy="56" rx="220" ry="220" fill="url(#aura)"/>
+<rect width="1800" height="112" fill="url(#fade)" mask="url(#mesh)"/>
+<rect width="1800" height="112" fill="url(#ink)" clip-path="url(#label)"/></svg>
