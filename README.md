@@ -17,9 +17,11 @@ I’m a fourth-year student at Bauman Moscow State Technical University (IU5). M
 
 <img src="assets/h-en-experience.svg" width="900" alt="Experience" />
 
-**X5** · Data Analyst · Since November 20, 2026
+**X5** · Data Analyst · November 2026 - Present
 
-[<img src="assets/h-en-kaggle.svg" width="900" alt="Kaggle · Silver and Bronze" />](https://www.kaggle.com/seme4k0)
+I work in grocery retail analytics. I’m especially interested in measuring how promotions affect what people buy.
+
+[<img src="assets/h-en-kaggle.svg" width="900" alt="Kaggle" />](https://www.kaggle.com/seme4k0)
 
 | Competition | Rank & certificate |
 |---|---|
@@ -27,8 +29,6 @@ I’m a fourth-year student at Bauman Moscow State Technical University (IU5). M
 | **Enveda CASMI 2026** · mass spectra | [🥉 449th of 7,275](https://www.kaggle.com/certification/competitions/seme4k0/enveda-CASMI26-molecule-id-mass-spectra) |
 
 <img src="assets/h-en-research.svg" width="900" alt="Research" />
-
-Semyon Davshits and Svetlana Loseva · Bauman Moscow State Technical University · Both papers are currently unpublished.
 
 **PIERE 2026** · [Latency, energy, and fidelity of text embedding inference on the Apple Neural Engine](https://github.com/SeMe4K-0/ane-embedding-benchmark)
 > We compared latency, energy use and numerical fidelity for six text embedding models on an Apple M4 Pro. The Neural Engine used the least net energy across all 36 combinations of model, sequence length and batch size.
@@ -78,7 +78,7 @@ Semyon Davshits and Svetlana Loseva · Bauman Moscow State Technical University 
 |---|---|---|---|
 | 2026 | **E-CUP 2026 (Ozon)**: 30-day user GMV forecast · team O3 | ![14th of 316](https://img.shields.io/badge/14th%20of%20316-FF5CA8?style=flat-square) RMSLE 1.6631 | [solution](https://github.com/SeMe4K-0/Ozon-ecup-2026-user-ltv) |
 | 2026 | **Yandex ML Challenge** (Young & Yandex), final | ![42nd of 100 finalists](https://img.shields.io/badge/42nd%20of%20100%20finalists-FF5CA8?style=flat-square) | [certificate](certificates/2026-yandex-ml-challenge-42.pdf) |
-| 2026 | **Yandex School of Data Analysis** · AI Analytics Week | Completed · November 23-27 | [certificate](certificates/2026-shad-ai-analytics-week-en.pdf) |
+| 2026 | **Yandex School of Data Analysis** · AI Analytics Week | ![100 / 100](https://img.shields.io/badge/100%20%2F%20100-FF5CA8?style=flat-square) | [certificate](certificates/2026-shad-ai-analytics-week-en.pdf) |
 | 2026 | **Yandex School of Data Analysis** · AI Agents Security Week | ![99.81 / 100](https://img.shields.io/badge/99.81%20%2F%20100-FF5CA8?style=flat-square) guardrail, from 61.54 · red team 71.43 / 100 | [certificate](certificates/2026-shad-ai-agents-security-week.pdf) |
 | 2026 | **DatsSol hackathon** (DatsTeam): colony-control bot | ![16th of 166](https://img.shields.io/badge/16th%20of%20166-FF5CA8?style=flat-square) | [solution](https://github.com/SeMe4K-0/Hackathon_DatsTeam) |
 | 2026 | **Nornickel AI Science Hack**: ore classification from microscopy | ![finalist](https://img.shields.io/badge/finalist-FF5CA8?style=flat-square) macro-F1 0.91 | [solution](https://github.com/SeMe4K-0/OreScope) |

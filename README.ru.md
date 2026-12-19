@@ -17,9 +17,11 @@
 
 <img src="assets/h-ru-experience.svg" width="900" alt="Опыт работы" />
 
-**X5** · Аналитик данных · с 20 ноября 2026 года
+**X5** · Аналитик данных · ноябрь 2026 - настоящее время
 
-[<img src="assets/h-ru-kaggle.svg" width="900" alt="Kaggle · серебро и бронза" />](https://www.kaggle.com/seme4k0)
+Работаю с данными в продуктовом ритейле. Особенно интересуюсь тем, как оценить влияние акций на покупки.
+
+[<img src="assets/h-ru-kaggle.svg" width="900" alt="Kaggle" />](https://www.kaggle.com/seme4k0)
 
 | Соревнование | Место и сертификат |
 |---|---|
@@ -27,8 +29,6 @@
 | **Enveda CASMI 2026** · масс-спектры | [🥉 449 из 7 275](https://www.kaggle.com/certification/competitions/seme4k0/enveda-CASMI26-molecule-id-mass-spectra) |
 
 <img src="assets/h-ru-research.svg" width="900" alt="Научные работы" />
-
-Семён Давшиц и Светлана Лосева · МГТУ им. Н. Э. Баумана · обе статьи пока не опубликованы.
 
 **PIERE 2026** · [Latency, energy, and fidelity of text embedding inference on the Apple Neural Engine](https://github.com/SeMe4K-0/ane-embedding-benchmark)
 > Сравнили скорость, энергопотребление и точность вычислений шести моделей текстовых эмбеддингов на Apple M4 Pro. Во всех 36 сочетаниях модели, длины текста и размера батча меньше всего энергии расходовал Neural Engine.
@@ -78,7 +78,7 @@
 |---|---|---|---|
 | 2026 | **E-CUP 2026 (Ozon)**: прогноз GMV пользователей на 30 дней · команда O3 | ![14 место из 316](https://img.shields.io/badge/14%20%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%D0%B8%D0%B7%20316-FF5CA8?style=flat-square) RMSLE 1.6631 | [решение](https://github.com/SeMe4K-0/Ozon-ecup-2026-user-ltv) |
 | 2026 | **Yandex ML Challenge** (Young & Yandex), финал | ![42 место из 100 финалистов](https://img.shields.io/badge/42%20%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%D0%B8%D0%B7%20100%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2-FF5CA8?style=flat-square) | [сертификат](certificates/2026-yandex-ml-challenge-42.pdf) |
-| 2026 | **ШАД Яндекса** · интенсив AI Analytics Week | Завершён · 23-27 ноября | [сертификат](certificates/2026-shad-ai-analytics-week-ru.pdf) |
+| 2026 | **ШАД Яндекса** · интенсив AI Analytics Week | ![100 / 100](https://img.shields.io/badge/100%20%2F%20100-FF5CA8?style=flat-square) | [сертификат](certificates/2026-shad-ai-analytics-week-ru.pdf) |
 | 2026 | **ШАД Яндекса** · интенсив AI Agents Security Week | ![99.81 / 100](https://img.shields.io/badge/99.81%20%2F%20100-FF5CA8?style=flat-square) guardrail, старт 61.54 · red team 71.43 / 100 | [сертификат](certificates/2026-shad-ai-agents-security-week.pdf) |
 | 2026 | **Хакатон DatsSol** (DatsTeam): бот управления колонией | ![16 место из 166](https://img.shields.io/badge/16%20%D0%BC%D0%B5%D1%81%D1%82%D0%BE%20%D0%B8%D0%B7%20166-FF5CA8?style=flat-square) | [решение](https://github.com/SeMe4K-0/Hackathon_DatsTeam) |
 | 2026 | **Норникель AI Science Hack**: классификация руд по микроскопии | ![финалист](https://img.shields.io/badge/%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82-FF5CA8?style=flat-square) macro-F1 0.91 | [решение](https://github.com/SeMe4K-0/OreScope) |
