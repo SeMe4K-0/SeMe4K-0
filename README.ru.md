@@ -19,13 +19,13 @@
 
 **X5** · Аналитик данных · ноябрь 2026 - настоящее время
 
-Работаю с данными в продуктовом ритейле. Особенно интересуюсь тем, как оценить влияние акций на покупки.
+Занимаюсь аналитикой в продуктовом ритейле в X5. Особенно интересуюсь эффективностью промо: как отличить покупки, которые произошли благодаря акции, от тех, которые случились бы и без неё. Эту задачу я разбираю в личном проекте [RetailHero](https://github.com/SeMe4K-0/X5-retailhero-uplift) на открытых данных.
 
 [<img src="assets/h-ru-kaggle.svg" width="900" alt="Kaggle" />](https://www.kaggle.com/seme4k0)
 
 | Соревнование | Место и сертификат |
 |---|---|
-| **RSNA Knee Abnormality Detection** · ROC AUC 0.944 · [Разбор](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) | [🥈 212 из 6 299](https://www.kaggle.com/certification/competitions/seme4k0/rsna-knee-abnormality-detection) |
+| **RSNA Knee Abnormality Detection** · ROC AUC 0.944 · [Разбор](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) | [🥈 212-е место](https://www.kaggle.com/certification/competitions/seme4k0/rsna-knee-abnormality-detection) |
 | **Enveda CASMI 2026** · масс-спектры | [🥉 449 из 7 275](https://www.kaggle.com/certification/competitions/seme4k0/enveda-CASMI26-molecule-id-mass-spectra) |
 
 <img src="assets/h-ru-research.svg" width="900" alt="Научные работы" />
