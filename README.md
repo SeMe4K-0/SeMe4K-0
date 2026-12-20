@@ -19,13 +19,13 @@ I’m a fourth-year student at Bauman Moscow State Technical University (IU5). M
 
 **X5** · Data Analyst · November 2026 - Present
 
-I work in grocery retail analytics. I’m especially interested in measuring how promotions affect what people buy.
+I work in grocery retail analytics at X5. I’m particularly interested in promotion effectiveness: which customers change what they buy because of an offer, rather than buying anyway. My independent [RetailHero project](https://github.com/SeMe4K-0/X5-retailhero-uplift) explores this question using public data.
 
 [<img src="assets/h-en-kaggle.svg" width="900" alt="Kaggle" />](https://www.kaggle.com/seme4k0)
 
 | Competition | Rank & certificate |
 |---|---|
-| **RSNA Knee Abnormality Detection** · ROC AUC 0.944 · [Write-up](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) | [🥈 212th of 6,299](https://www.kaggle.com/certification/competitions/seme4k0/rsna-knee-abnormality-detection) |
+| **RSNA Knee Abnormality Detection** · ROC AUC 0.944 · [Write-up](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/writeups/212th-place-silver-gold-batch-fine-tuning-on-to) | [🥈 212th place](https://www.kaggle.com/certification/competitions/seme4k0/rsna-knee-abnormality-detection) |
 | **Enveda CASMI 2026** · mass spectra | [🥉 449th of 7,275](https://www.kaggle.com/certification/competitions/seme4k0/enveda-CASMI26-molecule-id-mass-spectra) |
 
 <img src="assets/h-en-research.svg" width="900" alt="Research" />
